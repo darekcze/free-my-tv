@@ -27,7 +27,7 @@ import javax.net.ssl.HttpsURLConnection;
 /** Opt-in, outbound-only AIOS presence. No app usage or guest information is transmitted. */
 public final class AiosPresenceService extends Service {
     private static final String TAG = "AiosPresence";
-    private static final String ENDPOINT = "https://aios.darc.dev/api/devices/tv-presence/";
+    private static final String ENDPOINT = "https://aios.darc.dev/aios/api/devices/tv-presence/";
     private static final String PREFS = "aios_presence";
     private static final int INTERVAL_SECONDS = 60;
     private ScheduledExecutorService executor;
